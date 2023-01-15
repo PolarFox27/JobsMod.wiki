@@ -1,4 +1,4 @@
-## The Level Files
+## Levels File
 Each job is made of levels, and the player needs a certain amount of xp to pass to the next level. Levels are important as it is when reaching a new level that the player gets rewards and unlock items and blocks. The configuration of those levels is made in the file **_levels.json_**.
 This file has the following structure :
 
@@ -11,7 +11,7 @@ In this configuration, there are 2 jobs : **miner** and **hunter**. The numbers 
 You add many jobs as you want, as long as they all have different names (case sensitive). Jobs can have any number of levels, as long as it is more than 0, and that the xp required is not 0 or a negative number.
 ***
 
-## The Icons
+## Icons
 You can create custom icons for each of your jobs ! The icons must follow the following rules:
 * The file size must be 64x64 pixels, and the file must be a PNG file.
 * The name of the file should be _**job_name.png**_, where _**job_name**_ is the name of the job.
@@ -19,7 +19,7 @@ You can create custom icons for each of your jobs ! The icons must follow the fo
 
 You can also use the default icons I provide here, just be careful to change the file name.
 ***
-## The Translations
+## Translations
 Since you can configure the job names, you also have to configure the translations in the languages you want. This is done in the **_translations.json_** file. The file has the following structure: 
 
     {
