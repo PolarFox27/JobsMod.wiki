@@ -14,4 +14,27 @@ You add many jobs as you want, as long as they all have different names (case se
 ## The Icons
 You can create custom icons for each of your jobs ! The icons must follow the following rules:
 * The file size must be 64x64 pixels, and the file must be a PNG file.
-* 
+* The name of the file should be _**job_name.png**_, where _**job_name**_ is the name of the job.
+* All the icons should be put in the _**icons**_ folder.
+
+You can also use the default icons I provide here, just be careful to change the file name.
+***
+## The Translations
+Since you can configure the job names, you also have to configure the translations in the languages you want. This is done in the **_translations.json_** file. The file has the following structure: 
+
+    {
+        "job.miner":{
+            "en_us":"Miner",
+            "fr_fr":"Mineur"
+        },
+        "job.hunter":{
+            "en_us":"Hunter",
+            "fr_fr":"Chasseur"
+        }
+    }
+
+Each entry has the format _**job.job_name**_. Each job must have an entry in this file (except if you want display bugs of course). You can add as many translations as you want for each job, or just the English one, you can do as you want. Please note that the mod is only available in English or French at the moment, so it might be weird to have some texts and names translated and others not.
+
+In the example above, there are translations in English and French for the jobs **miner** and **hunter**.
+
+
