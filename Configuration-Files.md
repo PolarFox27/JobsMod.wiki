@@ -1,5 +1,3 @@
-# Where are the Configuration files ?
-***
 ## Single-player Worlds
 Each world needs to be configured separately.
 
@@ -23,6 +21,8 @@ The configuration is not done in Minecraft itself, so the server can be stopped.
 
 **3) Open the server folder:**
 Go to your server folder. Then follow the path **_server name > jobs_**, where _**server name**_ is the name of your server folder. There, you will find all the configurations files.
+
+For servers, the configuration is only done in the server files, any player wanting to play on the server just needs to have the mod installed, no configuration needed on the client side. It is very easy to set up.
 
 
 ***
