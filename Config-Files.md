@@ -2,10 +2,28 @@
 ***
 ## Single-player Worlds
 Each world needs to be configured separately.
-**1) Create your world**
-**2) Save and Exit**
+
+**1) Create your world**:
+You can use an already existing world of course
+
+**2) Save and Exit**:
+The configuration is not done in Minecraft itself, so you can exit the world. Once you will have configured the files, re-open the world and the changes will load automatically.
+
 **3) Open the world folder:**
+Go to your _**.minecraft**_ folder. Then follow the path **_.minecraft > saves > world name > jobs_**, where _**world name**_ is the name of your world. There, you will find all the configurations files.
 
 
 ***
 ## Servers
+**1) Start your server once**:
+You can use an already existing server of course
+
+**2) Stop the server**:
+The configuration is not done in Minecraft itself, so the server can be stopped. Once you will have configured the files, re-start the server and the changes will load automatically.
+
+**3) Open the server folder:**
+Go to your server folder. Then follow the path **server name > jobs_**, where _**server name**_ is the name of your server folder. There, you will find all the configurations files.
+
+
+***
+You are now ready to configure the mod ! Please note that since all the files are JSON files, you will need to understand the JSON syntax in order to configure your files correctly. You can use this [JSON Validator](https://jsonlint.com/) to check if the syntax in your files is correct. Simply copy-paste the content of your file and click on **Validate JSON**. It will then tell you if your file is valid and where are the errors if any. You can also use the template I provide here.
