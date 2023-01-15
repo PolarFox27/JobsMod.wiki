@@ -1,4 +1,4 @@
-## Levels File
+## Levels
 Each job is made of levels, and the player needs a certain amount of xp to pass to the next level. Levels are important as it is when reaching a new level that the player gets rewards and unlock items and blocks. The configuration of those levels is made in the file **_levels.json_**.
 This file has the following structure :
 
