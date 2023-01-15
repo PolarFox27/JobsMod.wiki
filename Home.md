@@ -6,7 +6,7 @@ Jobs is a mod that adds a jobs system to Minecraft, to give a new dimension of p
 
 _Note : this wiki explains how the latest 1.16.5 version of the mod works, I will update the mod for other versions in a somewhat near future._
 ***
-### Menu
+# Menu
 1) [Where are the config files ?](https://github.com/PolarFox27/JobsMod/wiki/Config-Files)
 2) [How to create your own jobs](https://github.com/PolarFox27/JobsMod/wiki/Jobs)
 3) [How to block/unlock items and blocks](https://github.com/PolarFox27/JobsMod/wiki/Blocked-Items-&-Blocks)
