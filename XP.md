@@ -105,3 +105,7 @@ The xp gained by bredding mobs is configured in the _**xp_breeding.json**_ file.
 This file has the same structure as the _**xp_killing.json**_ file above, with the same rules to respect about the syntax. The player gets xp when he breeds an entity (to be more precise : when a cute baby mob is born).
 
 In this example configuration, if you are Miner level 3 and you manage to breed 2 chicken, you will get 4xp for Miner.
+
+
+***
+Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
