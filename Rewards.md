@@ -1,0 +1,22 @@
+Each time a player passes to the next level for a job, he receives items as rewards. You can customize precisely which items and in which quantities in the _**rewards.json**_ file. The file has the following structure:
+
+    {
+        "miner":{
+            "3":[
+                {"item":"minecraft:diamond","count":2,"metadata":0},
+                {"item":"minecraft:emerald","count":10,"metadata":0},
+                {"item":"minecraft:iron_ingot","count":16,"metadata":0}
+            ],
+            "5":[
+                {"item":"minecraft:diamond_block","count":1,"metadata":0},
+                {"item":"minecraft:emerald_block","count":1,"metadata":0},
+                {"item":"minecraft:stone","count":64,"metadata":0}
+            ]
+        }
+    }
+
+This file is probably the file with the most complicated structure, so be very careful when modifying it about the syntax ! In this file, for each job, you can add entries for levels. All jobs do not need to be in this file, and be careful to use levels that exist for that specific job (like configured in the _**levels.json**_ file). For example, if the max level of Miner is 7, do not set rewards for level 8.
+
+For each level, you can add as many rewards as you want. Rewards are basically item stacks : you can choose the item/block, the count and the metadata. (if you don't know what the metadata is or you don't want to use it, leave the metadata to 0). The count can be any number between 1 and 64 (or the max amount for your item, like 1 for any tool).
+
+In this example configuration, when a player reaches Miner level 3, he will receive in his inventory 2 diamonds, 10 emeralds and 16 iron ingots. When he reaches Miner level 5, he will receive 1 diamond block, 1 emerald block and a full stack of stone blocks.
