@@ -38,3 +38,5 @@ Each entry has the format _**job.job_name**_. Each job must have an entry in thi
 In the example above, there are translations in English and French for the jobs **miner** and **hunter**.
 
 
+***
+Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
