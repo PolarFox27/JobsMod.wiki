@@ -28,3 +28,9 @@ For servers, the configuration is only done in the server files, any player want
 ***
 ## Files Syntax
 You are now ready to configure the mod ! Please note that since all the files are JSON files, you will need to understand the JSON syntax in order to configure your files correctly. You can use this [JSON Validator](https://jsonlint.com/) to check if the syntax in your files is correct. Simply copy-paste the content of your file and click on **Validate JSON**. It will then tell you if your file is valid and where are the errors if any. You can also use the template I provide here.
+
+In the files, when configuring items and block, use the same identifier as you would use in the **/give** command in-game. When configuring entities, use the same identifier as in the **/summon** command. Here are a few examples : 
+
+    "item": "minecraft:diamond"
+    "block": "minecraft:stone"
+    "entity": "minecraft:cow"
