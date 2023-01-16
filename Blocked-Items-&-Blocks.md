@@ -30,3 +30,6 @@ You can configure blocks to be impossible to break until the player reaches a pa
     }
 
 With this example configuration, the player wont be able to break iron ores until he reaches Miner level 2, he wont be able to break obsidian until he reaches Hunter level 18, etc. You can add as many blocks as you want (but not duplicates !) for any jobs at any level. The levels can be anything from 1 to the max level of the job (configured in the **levels.json** file). Not every job needs an entry in this file.
+
+***
+Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
