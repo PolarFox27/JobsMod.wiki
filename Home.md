@@ -11,4 +11,4 @@ _Note : this wiki explains how the latest 1.16.5 version of the mod works, I wil
 2) [How to create your own jobs](https://github.com/PolarFox27/JobsMod/wiki/Jobs)
 3) [How to block/unlock items and blocks](https://github.com/PolarFox27/JobsMod/wiki/Blocked-Items-&-Blocks)
 4) [How to configure how you gain xp](https://github.com/PolarFox27/JobsMod/wiki/XP)
-5) How to configure the jobs rewards
+5) [How to configure the jobs rewards](https://github.com/PolarFox27/JobsMod/wiki/Rewards)
