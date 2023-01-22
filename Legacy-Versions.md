@@ -1,38 +1,26 @@
 The Jobs mod is a mod that adds a jobs system to Minecraft. The players will gain xp for one of the four jobs (Hunter, Magician, Farmer and Miner) by executing some actions, like mining ores, harvesting crops, killing mobs, etc. The goal is to reach the max level (level 25) for each job. At each level, the player will receive rewards and unlock blocked crafts !
 
- 
-
 This mod can be used to create a more RP world, or create a progress and quests for an RPG server. The mod can be used in Singleplayer worlds, or in Forge and Mohist Servers.
 
- 
+The mod can be configured by choosing in the config files how much xp you gain for each action, which crafts are blocked until which level and what reward is gained at each level.
+***
+### Disclaimers
 
-The mod can be fully configured, by choosing in the config files how much xp you gain for each action, which crafts are blocked until which level and what reward is gained at each level.
+* The configuration of the mod requires a good knowledge on JSON structures and syntax.
+* Because this mod modify the crafting system, it may not be compatible with mods that also modify the crafting system. 
+***
+# Configuration
 
- 
+### How to find the configuration folder of my world / server ?
 
-/!\ The configuration of the mod requires a good knowledge on JSON structures and syntax.
+* In a singleplayer world :
+First create your world, then go to your “**_.minecraft_**” folder, then go to “_**.minecraft > saves > world_name > jobs > data**_”, where _**world_name**_ is the name of your world.
 
- /!\ Because this mod modify the crafting system, it may not be compatible with mods that also modify the crafting system. 
-
- 
-
- 
-
-Configuration :
-
- 
-
-How to find the configuration folder of my world / server ?
-
-In a singleplayer world :
-First create your world, then go to your “.minecraft” folder, then go to “.minecraft > saves > world_name > jobs > data”, where world_name is the name of your world.
-
-In a Forge/Mohist server :
-First, run your server once, then go to your server folder, then go to “server_folder > jobs > data”.
+* In a Forge/Mohist server :
+First, run your server once, then go to your server folder, then go to “_**server_folder > jobs > data**_”.
 
 All those files are created automatically when a new world or server is created, with a config template.
 
- 
 
 Syntax :To refer to a job, use “HUNTER”, “MAGICIAN”, “FARMER”, “MINER”
 
@@ -40,10 +28,10 @@ To refer to an item or a block, use “modid-item_name”,
 for example,the reference to Coal Ore is “minecraft-coal_ore”
 
  
+***
+### Configuration of XP Files :
 
-Configuration of XP Files :
-
-“breakblock.json” :
+* _**“breakblock.json”**_ :
 This file configures how much xp you gain when breaking blocks.
 
 The file is composed of those config :
@@ -60,7 +48,7 @@ In this case, the player will gain xp when breaking Coal Ore, 4xp at level 0, 5x
 
  
 
-“craftitem.json” & “smeltitem.json” :
+* _**“craftitem.json”**_ & **_“smeltitem.json”_** :
 Those files configures how much xp the player gain when crafting and smelting items.
 
 Config Example :
@@ -77,7 +65,7 @@ In this case, the player will gain 5 xp at level 0 when collecting iron ingots i
 
  
 
-“harvestcrop.json” :
+* _**“harvestcrop.json”**_ :
 This file configures how much xp the player gain when harvesting mature crops. Example :
 
             "minecraft-wheat_seeds": {
@@ -92,7 +80,7 @@ For this file, you need to use the Seed Item instead of the block, you can check
 
  
 
-“killentity.json” :
+* _**“killentity.json”**_ :
 This file configures how much xp the player gain when killing a mob. Example :
 
             "Cow": {
@@ -107,7 +95,7 @@ In this case, the player will not gain xp when killing a cow at level 0, will ga
 
  
 
-Configuration of Blocked Crafts (blockedcraft.json) :
+* Configuration of Blocked Crafts (**blockedcraft.json**) :
 
 This file configures which crafts are blocked until which level.
 
@@ -125,7 +113,7 @@ In this case, the player will not be able to craft a Diamond Pickaxe before he r
 
  
 
-Configuration of Rewards (rewards.json) :
+* Configuration of Rewards (**rewards.json**) :
 
 This file configures the rewards that the player will receive each time he passes to the superior level.
 
@@ -188,8 +176,8 @@ Example :
 This file is composed of 4 “block” like this, one for each job. In this case, when the player reaches level 1 for the job Hunter, he will receive 3 Coal, when he reaches level 2 of the job Hunter, he will receive 1 Coal and 1 Diamond, etc.
 
  
-
-Mod Config File since version 1.3 (1.12.2 only) : 
+***
+### Mod Config File since version 1.3 (1.12.2 only) : 
 
 This file can be found at the same place than the others json files (/jobs/config.json)
 
@@ -208,8 +196,8 @@ Craft : 1 Book + 4 Lapis + 4 Redstone Dust => 1 Jobs Book
 Use : when you right click this book, the Jobs Menu is opened
  
 
-
-In-Game Use :
+***
+### In-Game Use :
 
  To access the job menu in-game, you can press the key J. (you can change it in the controls options) In this menu, you can see how you can gain xp for each job, and which crafts are blocked for your current level.
 
@@ -218,15 +206,16 @@ In-Game Use :
 
 There is also 3 admin commands, useful on servers :
 
-jobs-info <Player> : shows the jobs levels of a player.
-jobs-set <Player> <Job> <level> <xp> : sets the level and the xp of the specified job for a player.
-Jobs-add <Player> <Job> <xp> : adds xp of the specified job to a player.
+* jobs-info <Player> : shows the jobs levels of a player.
+* jobs-set <Player> <Job> <level> <xp> : sets the level and the xp of the specified job for a player.
+* Jobs-add <Player> <Job> <xp> : adds xp of the specified job to a player.
+
 Those commands need a permission level 2 (op players) to be executed.
 
  
 
-
- Useful Informations : 
+***
+### Useful Informations : 
 
  
 XP needed per level : (100, 150, 250, 500, 800, 1150, 1550, 2000, 2500, 3100, 3750, 4500, 5500, 7000, 9000, 11500, 15.000, 19.000, 24.000, 30.000, 39.250, 49.500, 63.100,       80.000, 100.000)
@@ -244,8 +233,11 @@ Mobs that can be killed to gain XP :
 
  Chicken, Cow, Sheep, Pig, Horse, Donkey, Rabbit, Slime, Player
 Zombie, Skeleton, Creeper, Enderman, Spider, Cave Spider, Blaze, Ghast, Magma Cube, Witch, Wither Skeleton, Zombie Pigman, Guardian, Elder Guardian, Wither, Ender Dragon
-from 1.16.5 (version 2.0) : Piglin, Hoglin, Zoglin, Drawned, Dolphin
+from 1.16.5 (version 2.0) : Piglin, Hoglin, Zoglin, Drawned, Dolphin.
   
 
-You can download a template config in the branch PolarFox27-misc.
+You can download a template config here:
+* [legacy-config-1.16.5.zip](https://github.com/PolarFox27/JobsMod/files/10474084/legacy-config-1.16.5.zip)
+* [legacy-config-1.12.2.zip](https://github.com/PolarFox27/JobsMod/files/10474085/legacy-config-1.12.2.zip)
+
 The mod can be downloaded here : https://www.curseforge.com/minecraft/mc-mods/jobs
