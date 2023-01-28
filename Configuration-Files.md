@@ -34,3 +34,13 @@ In the files, when configuring items and block, use the same identifier as you w
     "item": "minecraft:diamond"
     "block": "minecraft:stone"
     "entity": "minecraft:cow"
+
+***
+## Template
+
+A template configuration can be downloaded: [jobs-template.zip](https://github.com/PolarFox27/JobsMod/files/10527360/jobs-template.zip). This template can be extracted in the **_jobs_** configuration folder.
+
+It contains: 
+* 4 Jobs
+* 4 Icons
+* All the files configured with a random configuration. These files are not meant to create a configuration that is ready to be used to play. It simply gives you more advanced configuration examples than the ones provided in this Wiki.
