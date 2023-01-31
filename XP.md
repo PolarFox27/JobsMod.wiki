@@ -1,10 +1,11 @@
-There are 6 ways of winning xp in this mod : 
+There are 7 ways of winning xp in this mod : 
 1. Crafting Items
 2. Smelting Items
 3. Breaking Blocks
 4. Harvesting Crops
 5. Killing Mobs
 6. Breeding Mobs
+7. Fishing Items
 
 You can configure any job to gain xp using any of those 6 categories. Each category has its own config file, all stored in the _**xp**_ folder.
 ***
@@ -105,6 +106,21 @@ The xp gained by bredding mobs is configured in the _**xp_breeding.json**_ file.
 This file has the same structure as the _**xp_killing.json**_ file above, with the same rules to respect about the syntax. The player gets xp when he breeds an entity (to be more precise : when a cute baby mob is born).
 
 In this example configuration, if you are Miner level 3 and you manage to breed 2 chicken, you will get 4xp for Miner.
+
+***
+## Fishing Items  _(Not Present in the Mod yet)_
+The xp gained by fishing items is configured in the _**xp_fishing.json**_ file. This file has the following structure:
+
+    {
+         "miner":[
+            {"item":"minecraft:cod","xp":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]},
+            {"item":"minecraft:pufferfish","xp":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]}
+        ]
+    }
+
+This file has the same structure as the _**xp_crafting.json**_ file above, with the same rules to respect about the syntax. 
+
+In this example configuration, if you are Miner level 6 and you fish a cod, you will get 7xp for Miner.
 
 
 ***
