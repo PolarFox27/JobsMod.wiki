@@ -108,7 +108,7 @@ This file has the same structure as the _**xp_killing.json**_ file above, with t
 In this example configuration, if you are Miner level 3 and you manage to breed 2 chicken, you will get 4xp for Miner.
 
 ***
-## Fishing Items  _(Not Present in the Mod yet)_
+## Fishing Items
 The xp gained by fishing items is configured in the _**xp_fishing.json**_ file. This file has the following structure:
 
     {
