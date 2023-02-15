@@ -1,3 +1,13 @@
+There are multiple ways to block items and blocks and specify at which level they are unlocked in the mod:
+1. Blocked Crafts -> certain items/blocks are uncraftable before the required level is reached.
+2. Blocked Blocks -> certain blocks are unbreakable before the required level is reached.
+3. Blocked Equipments -> the player can't put armor pieces before the required level is reached.
+4. Blocked Left Clicks -> prevents a player from using the left click with an item (useful to block tools and swords for example)
+5. Blocked Right Clicks -> prevents a player from using the right click with an item (food, ender pearl, etc)
+
+You can configure any job to gain xp using any of those 6 categories. Each category has its own config file, all stored in the _**blocked**_ folder.
+***
+
 ## Blocked Crafts
 You can configure crafts to be blocked until the player reaches a particular level for a certain job. The player will only be able to craft those items/blocks once he reaches that particular level in the job. This is configured in the **_blocked_crafts.json_** file. The file has the following structure:
 
