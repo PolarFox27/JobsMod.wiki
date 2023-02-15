@@ -15,7 +15,7 @@ _Note : this wiki explains how the latest 1.16.5 version of the mod works, I wil
 6) [Troubleshooting](https://github.com/PolarFox27/JobsMod/wiki/Troubleshooting)
 ***
 
-## Previous Versions
+# Previous Versions
 The mod version for 1.12.2 and early 1.16.5 (before v3.0) is not updated to work with all the functionalities explained in this wiki. This is the page explaining how those legacy versions can be configured : 
 [How to configure the legacy versions](https://github.com/PolarFox27/JobsMod/wiki/Legacy-Versions)
 
