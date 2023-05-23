@@ -20,7 +20,7 @@ You can use an already existing server of course
 The configuration is not done in Minecraft itself, so the server can be stopped. Once you will have configured the files, re-start the server and the changes will load automatically.
 
 **3) Open the server folder:**
-Go to your server folder. Then follow the path **_server name > jobs_**, where _**server name**_ is the name of your server folder. There, you will find all the configurations files.
+Go to your server folder. Then follow the path **_server name > world name > jobs_**, where _**server name**_ is the name of your server folder, and _**world name**_ is the name of the world. There, you will find all the configurations files.
 
 For servers, the configuration is only done in the server files, any player wanting to play on the server just needs to have the mod installed, no configuration needed on the client side. It is very easy to set up.
 
