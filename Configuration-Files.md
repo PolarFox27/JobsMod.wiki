@@ -1,4 +1,4 @@
-The configuration files are stored in the world save folder. Here's how to find it if you don't know where it is
+The configuration files are stored in the world save folder. Here's how to find it if you don't know where it is.
 
 ## Single-player Worlds
 Each world needs to be configured separately.
