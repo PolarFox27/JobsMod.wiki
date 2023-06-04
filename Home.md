@@ -4,7 +4,7 @@ Welcome to the Jobs wiki, a wiki that explains you in details how the Jobs mod w
 
 Jobs is a mod that adds a jobs system to Minecraft, to give a new dimension of progress to your games. You will have to gain xp for each jobs to unlock items and blocks. The best part is that it is completely customizable ! You can create your own jobs and choose precisely which items you must unlock and how you gain xp for the different jobs.
 
-_Note : this wiki explains how the latest 1.16.5 version of the mod works, I will update the mod for other versions in a somewhat near future._
+_Note : The wiki explains how the mod works after v3.0 which is currently available in 1.16.5 and 1.18.2._
 ***
 # Menu
 1) [Where are the config files ?](https://github.com/PolarFox27/JobsMod/wiki/Configuration-Files)
