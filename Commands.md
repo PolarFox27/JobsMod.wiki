@@ -1,26 +1,24 @@
-OP players can use some in-game commands. They are particularly useful on servers, not really in single-player worlds. There are 3 commands available:
-* /jobs-info
-* /jobs-set
-* /jobs-add
+OP players can use the /job command. It will allow them to query or change the jobs progression of any player. The command is available at permission level 2 or higher.
 
-The commands are available at permission level 2 or higher.
+_/!\ This command is a new feature and is only available for 1.16.5 for the moment. If you play using another version, you can use the old commands /jobs-info, /jobs-set and /jobs-add that have a similar syntax and behavior._
+
 
 ***
-## Info Command
+## Statistics Command
 
-    /jobs-info [Player]
+    /jobs stats player [players]
+    /jobs stats job [job]
 
-This commands gives you a summary of the progression of a player in all jobs.
+The first command gives you a summary of the progression of a player (or multiple players) for all their jobs. The second command will show the progression of all active players for a given job. (sorted from most advanced to least advanced)
 ***
 ## Set Command
 
-    /jobs-set [Player] [Job] [total xp]
-    /jobs-set [Player] [Job] [level] [xp]
+    /jobs set [players] [job] [level] [xp]
 
-This command sets the progression of a player in the job you want to what ever amount you want. Do not set player jobs to negative values ! You can either set the level and the xp to a precise number, or the total xp, which will be converted to levels and xp automatically. The player will not receive any level rewards from the levels they may have unlocked.
+This command sets the progression of a player (or multiple players) in the given job to what ever progression you want. Do not set player jobs to negative values ! You can set the level and the xp to a precise number. The player will not receive any level rewards from the levels they may have unlocked.
 ***
 ## Add Command
    
-    /jobs-add [Player] [Job] [xp]
+    /jobs add [players] [job] [xp]
 
-This commands will give xp to a player, and the player will see the animation and gain any level rewards if the added xp makes them pass to the next level.
+This commands will give xp to a player (or multiple players), and they will see the animation and gain any level rewards if the added xp makes them pass to a higher level.
