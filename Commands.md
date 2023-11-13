@@ -1,4 +1,4 @@
-OP players can use the /job command. It will allow them to query or change the jobs progression of any player. The command is available at permission level 2 or higher.
+OP players can use the **/job** command. It will allow them to query or change the jobs progression of any player. The command is available at permission level 2 or higher.
 
 _/!\ This command is a new feature and is only available for 1.16.5 for the moment. If you play using another version, you can use the old commands /jobs-info, /jobs-set and /jobs-add that have a similar syntax and behavior._
 
