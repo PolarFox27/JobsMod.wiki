@@ -1,4 +1,16 @@
 There are multiple ways to block items and blocks and specify at which level they are unlocked in the mod:
+
+| Config File      | Usage      |
+|----------------|----------------|
+| blocked_blocks.json   | Configure certain blocks to be unbreakable before the required level is reached.   |
+| blocked_block_usages.json   | Prevents a player from interacting with certain blocks before a certain level is reached.   |
+| blocked_crafts.json   | Configure certain items/blocks to be uncraftable before the required level is reached.   |
+| blocked_equipments.json   | Configure certain items to be unequippable (as armor) before the required level is reached.   |
+| blocked_left_clicks.json  | Prevents a player from using the left click with certain items (tools, weapons, etc)   |
+| blocked_right_clicks.json   | Prevents a player from using the right click with certain items (food, ender pearls, etc)   |
+| blocked_placements.json   | Prevents a player from placing certain blocks before a certain level is reached.   |
+
+
 1. Blocked Crafts -> certain items/blocks are uncraftable before the required level is reached.
 2. Blocked Blocks -> certain blocks are unbreakable before the required level is reached.
 3. Blocked Equipments -> the player can't put armor pieces before the required level is reached.
@@ -55,4 +67,7 @@ These files are configured in the same way as the Blocked Blocks file. You can l
 
 _Note: only available from version 3.3.0.0 onwards. (currently released only for 1.18.2)_
 
-Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
+
+*** 
+
+### Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
