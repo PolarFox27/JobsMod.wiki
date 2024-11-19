@@ -10,16 +10,6 @@ There are multiple ways to block items and blocks and specify at which level the
 | blocked_right_clicks.json   | Prevents a player from using the right click with certain items (food, ender pearls, etc)   |
 | blocked_placements.json   | Prevents a player from placing certain blocks before a certain level is reached.   |
 
-
-1. Blocked Crafts -> certain items/blocks are uncraftable before the required level is reached.
-2. Blocked Blocks -> certain blocks are unbreakable before the required level is reached.
-3. Blocked Equipments -> the player can't put armor pieces before the required level is reached.
-4. Blocked Left Clicks -> prevents a player from using the left click with an item (useful to block tools and swords for example)
-5. Blocked Right Clicks -> prevents a player from using the right click with an item (food, ender pearl, etc)
-6. Blocked Placements -> prevents a player from placing certain blocks before a certain level is reached.
-7. Blocked Block Use -> prevents a player from interacting with certain blocks before a certain level is reached.
-
-You can configure any job to gain xp using any of those 6 categories. Each category has its own config file, all stored in the _**blocked**_ folder.
 ***
 
 ## Blocked Crafts
