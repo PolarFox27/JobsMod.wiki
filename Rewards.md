@@ -21,6 +21,46 @@ For each level, you can add as many rewards as you want. Rewards are basically i
 
 In this example configuration, when a player reaches Miner level 3, he will receive in his inventory 2 diamonds, 10 emeralds and 16 iron ingots. When he reaches Miner level 5, he will receive 1 diamond block, 1 emerald block and a full stack of stone blocks.
 
+***
+
+## NBT Tags
+You can specify nbt tags for the reward items, by using the JSON structure of nbt tags. It is similar to how they work for the /give command in-game. This is an example with 3 items gained at Miner level 1:
+
+ - A Fortune III Diamond Pickaxe
+ - A rickroll book
+ - An enchanted book with all the best enchantments for a bow
+
+This is the configuration file snippet to do that:
+
+```
+{
+	"miner":{
+		"1":[
+			{"item":"minecraft:diamond_pickaxe","count":1,"metadata":30, "tag": {"Enchantments":[{"id":"minecraft:fortune","lvl":3}]}},
+			{"item":"minecraft:written_book","count":1,"metadata":0, "tag": {"pages":["{\"text\":\"Never gonna give you up\"}"],"title":"Rickroll","author":"Rick Astley"}},
+			{"item":"minecraft:emerald","count":1,"metadata":0},
+			{
+				"item":"minecraft:enchanted_book",
+				"count":1,
+				"metadata":0,
+				"tag" : 
+				{
+				  "StoredEnchantments": [
+				    {"id": "minecraft:power", "lvl": 5},
+				    {"id": "minecraft:punch", "lvl": 2},
+				    {"id": "minecraft:flame", "lvl": 1},
+				    {"id": "minecraft:infinity", "lvl": 1}
+				  ],
+				  "display": {
+				    "Name": "{\"text\":\"Bow Enchantment Book\",\"color\":\"gold\",\"italic\":false}"
+				  }
+				}
+			}
+		],
+...
+
+```
+
 
 ***
 Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
