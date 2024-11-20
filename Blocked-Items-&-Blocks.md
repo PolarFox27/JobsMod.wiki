@@ -59,7 +59,7 @@ These files are configured in the same way as the Blocked Crafts file. You can l
 ## Blocked Block Use / Block Placement
 These files are configured in the same way as the Blocked Blocks file. You can look at the template for inspiration.
 
-_Note: only available from version 3.3.0.0 onwards. (currently released only for 1.18.2)_
+_Note: only available from version 3.3.0.0 onwards. (currently released only for 1.18.2 and 1.20.1)_
 
 
 *** 
