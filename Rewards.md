@@ -61,7 +61,7 @@ This is the configuration file snippet to do that:
 
 ```
 
-_Note: This is only available from version 3.3.0.0 onwards. (currently only available for 1.18.2)_
+_Note: This is only available from version 3.3.0.0 onwards. (currently only available for 1.18.2 and 1.20.1)_
 
 ***
 Don't forget to check your file syntax here: [JSON Validator](https://jsonlint.com/)
